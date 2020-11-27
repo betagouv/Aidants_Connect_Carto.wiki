@@ -53,9 +53,15 @@ python manage.py load_transformed_data_set_csv data/hub/hub_abc/hub_abc_import_c
 
 Exemples : DataGouv, ApiViz
 
-## Pistes d'amélioration
+## Annexes
+
+### Pistes d'amélioration
 
 - Rendre plus transparente l'étape 3 de transformation d'un jeu de donnée
   - extraire complètement le script de l'application
   - proposer un interface pour permettre aux fournisseurs de données de le réaliser eux-mêmes
   - être plus clair sur les valeurs attendues/possibles de chaque champs
+
+### Images
+
+![2020-11-10 Workflow import](https://user-images.githubusercontent.com/7147385/100472627-e81bb380-30dc-11eb-9607-b615b8ca35c5.png)
