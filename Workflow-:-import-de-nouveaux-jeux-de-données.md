@@ -38,18 +38,24 @@ Une fois le jeu de donnée transformé, on peut le valider grâce à des outils 
 
 ## Etape 4 : Script d'import du jeu de données dans l'outil de cartographie nationale actuel
 
-- `python manage.py transform_data_set_csv <fichier de correspondance>`
+- Ce script va importer le jeu de données transformé dans la base de donnée de l'application https://carto.aidantsconnect.beta.gouv.fr
+- Ce script doit être lancé sur l'instance de production de l'application
+- `python manage.py load_transformed_data_set_csv <fichier de correspondance>`
+
 ```
 // Exemples d'usage
-python manage.py load_transformed_data_set_csv data/hub_abc/hub_abc_import_config.csv
+python manage.py load_transformed_data_set_csv data/hub/hub_abc/hub_abc_import_config.csv
 ```
 
 ## Etape 5 : Partage du jeu de données en open data, import dans d'autres applications
 
-TBD
+à définir
 
 Exemples : DataGouv, ApiViz
 
 ## Pistes d'amélioration
 
-- Rendre l'étape de transformation d'un jeu de donnée transparente, et proposer un interface pour permettre aux fournisseurs de données de le réaliser eux-mêmes.
+- Rendre plus transparente l'étape 3 de transformation d'un jeu de donnée
+  - extraire complètement le script de l'application
+  - proposer un interface pour permettre aux fournisseurs de données de le réaliser eux-mêmes
+  - être plus clair sur les valeurs attendues/possibles de chaque champs
