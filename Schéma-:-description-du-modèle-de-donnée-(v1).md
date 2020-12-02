@@ -2,8 +2,7 @@
 
 Présenter une première version du modèle de donnée générique : les champs clés ainsi que leur format.
 > - Le nom des colonnes des fichier csv est flexible, il suffira ensuite de mapper le nom de la colonne avec le nom du champ générique
-> ✅ le nom des colonnes passera surement en français pour plus de lisibilité
-> - Des ajustement sont bien sûr possible après concertation lors des ateliers
+> - Des ajustement sont bien sûr possible après concertation lors des ateliers ou des retours utilisateurs/fournisseurs de données
 
 Ce document n'est pas nécessairement à jour !
 > - Il a été créé à l'automne 2020 par Raphael ODINI @raphodn
