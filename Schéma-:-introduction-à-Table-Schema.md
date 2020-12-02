@@ -23,10 +23,24 @@ Frictionless : Spec technique
 
 ### Création d'un modèle de donnée
 
+> Je souhaite écrire mon modèle de donnée au format Table Schema.
+
 Template de départ pour les dépôts contenant un schéma Table Schema
 - https://github.com/etalab/tableschema-template
 
 ### Validation d'un modèle de donnée
+
+> J'ai créé mon modèle de donnée au format Table Schema, comment être sûr qu'il est valide ?
+
+Frictionless (package Python)
+- https://pypi.org/project/frictionless/
+```
+frictionless validate --source-type schema data/schema/schema.json
+```
+
+### Validation d'un jeu de donnée
+
+> J'ai un jeu de donnée, comment être sûr qu'il respecte bien le modèle de donnée ? Si il comporte des erreurs, lesquelles ?
 
 Validata
 - https://go.validata.fr/
@@ -42,7 +56,6 @@ Etalab csv-gg (create forms from Table Schemas and let users create valid CSV ro
 Frictionless (package Python)
 - https://pypi.org/project/frictionless/
 ```
-frictionless validate --source-type schema data/schema/schema.json
 frictionless validate --schema data/schema/schema.json data/schema/exemple-valide.csv
 ```
 
@@ -55,3 +68,7 @@ Autres exemples
 - https://github.com/etalab/schema.data.gouv.fr/tree/master/aggregateur/data
 - https://github.com/etalab/schema-stationnement
 - https://git.opendatafrance.net/scdl/marches-publics/-/blob/master/schema.json
+
+## Le modèle de donnée des lieux de l'inclusion numérique
+
+Voir le dossier [`/schema`](https://github.com/betagouv/Aidants_Connect_Carto/tree/master/schema) du code.
