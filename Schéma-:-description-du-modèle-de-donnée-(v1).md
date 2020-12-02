@@ -8,7 +8,7 @@ Présenter une première version du modèle de donnée générique : les champs 
 Ce document n'est pas nécessairement à jour !
 > - Il a été créé à l'automne 2020 par Raphael ODINI @raphodn
 > - Il a servi de documentation détaillé pour la première version de notre schéma de donnée (schema.json au format Table Schema. Plus d'infos sur Table Schema [ici](https://github.com/betagouv/Aidants_Connect_Carto/wiki/Sch%C3%A9ma-:-introduction-%C3%A0-Table-Schema))
-> - Le mieux est de regarder en parallèle le shema.json actuel : [ici](https://github.com/betagouv/Aidants_Connect_Carto/tree/master/schema)
+> - **Le mieux est de regarder en parallèle le schema.json actuel** [ici](https://github.com/betagouv/Aidants_Connect_Carto/tree/master/schema)
 
 **Table des matières**
 
