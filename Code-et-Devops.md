@@ -6,9 +6,12 @@
 ## Github
 
 - Code : https://github.com/betagouv/Aidants_Connect_Carto
-- Donnée csv : https://github.com/betagouv/Aidants_Connect_Carto/tree/master/data
-- Schéma de donnée : https://github.com/betagouv/Aidants_Connect_Carto/tree/master/data/schema
+- Jeux de données (par fournisseur de donnée, au format csv) : https://github.com/betagouv/Aidants_Connect_Carto/tree/master/data (voir aussi [cette page du wiki (peut-être pas à jour...)](https://github.com/betagouv/Aidants_Connect_Carto/wiki/Donn%C3%A9e-:-liste-des-jeux-de-donn%C3%A9es)
+- Schéma de donnée (au format Table Schema) : https://github.com/betagouv/Aidants_Connect_Carto/tree/master/schema
+- Modèle de donnée de l'application (Django) : https://github.com/betagouv/Aidants_Connect_Carto/blob/master/aidants_connect_carto/apps/core/models.py
 - Wiki : ici :)
+
+Voir les autres pages du wiki pour comprendre comment l'on passe de jeux de données bruts, à des jeux de données respectant le modèle de donnée et prêts à êtres importés dans l'application.
 
 ## Hébergement
 
@@ -25,3 +28,8 @@ L'application est hébergée sur Scalingo.
 - Scalingo `osc-fr1`
 - Nom : `carto-aidants-connect-prod`
 - Url : https://carto.aidantsconnect.beta.gouv.fr/
+
+### Interface
+
+- URL : https://carto.aidantsconnect.beta.gouv.fr/
+- Jeux de données importés ? https://carto.aidantsconnect.beta.gouv.fr/datasets
