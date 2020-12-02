@@ -11,6 +11,18 @@ Quels bénéfices pour les jeux de données respectant le schéma de données ?
 > - La formalisation d’un schéma de données assure une pérennité des fichiers dans le temps ;
 > - La documentation d’un schéma de données existant est déjà rédigée et accessible.
 
+**Table des matières**
+
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [Guides](#guides)
+- [Outils (création et validation)](#outils)
+- Exemples
+- Le modèle de donnée des lieux de l'inclusion numérique
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## Guides
 
 Etalab : Créer des schémas de données
@@ -71,4 +83,28 @@ Autres exemples
 
 ## Le modèle de donnée des lieux de l'inclusion numérique
 
-Voir le dossier [`/schema`](https://github.com/betagouv/Aidants_Connect_Carto/tree/master/schema) du code.
+Voir le dossier [`/schema`](https://github.com/betagouv/Aidants_Connect_Carto/tree/master/schema) du code. Voir aussi la page https://github.com/betagouv/Aidants_Connect_Carto/wiki/Sch%C3%A9ma-:-description-du-mod%C3%A8le-de-donn%C3%A9e-(v1)
+
+### Comment proposer des champs à choix multiples avec ENUM ?
+
+### choix multiples
+
+```
+with space after comma
+(?:(?:^|, )(Dog|Cat|Bird|Mouse))+$
+- "Dog, Cat"
+
+without space after comma --> https://regexr.com/5djcs
+(?:(?:^|,)(Dog|Cat|Bird|Mouse))+$
+- "Dog,Cat"
+
+without space after comma and allow empty
+(?:(?:^|,)(|Dog|Cat|Bird|Mouse))+$
+- "Dog,Cat,"
+```
+
+### champs à rajouter ?
+
+- source_name
+- source_id
+- last_updated
