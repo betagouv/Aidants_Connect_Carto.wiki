@@ -69,7 +69,7 @@ Ce document n'est pas nécessairement à jour !
 
 |Nom actuel du champ|Type de valeur|Exemples de valeur|Toutes les valeurs possibles actuellement|
 |-|-|-|-|
-|`type_lieu`|chaine de caractère, avec mapping|- `EPN`<br>- `msap`<br>- `Médiathèque`|**UNE SEULE valeur possible**<br>- Centre social<br>- Organisme de sécurité sociale (CAF, CPAM, CARSAT, MSA...)<br>- Tiers-lieu & coworking, FabLab<br>- Association<br>- Maison de quartier<br>- Point Information Médiation Multi Services (PIMMS)<br>- Maison de Service au Public (MSAP)<br>- Bibliothèque / Médiathèque<br>- Organisme de formations<br>- Pôle Emploi<br>- Commune (Ville, CCAS, Centre Culturel...)<br>- Intercommunalité (EPCI)<br>- Administration / Collectivité territoriale<br>- Département (UTPAS, MDS, MDSI, UTAS...)<br>- Préfecture, Sous-Préfecture<br>- Autre / Inconnu|
+|`type_lieu`|chaine de caractère, avec mapping|(voir la colonne à droite)|**UNE SEULE valeur possible**<br>- Centre social<br>- Organisme de sécurité sociale (CAF, CPAM, CARSAT, MSA...)<br>- Tiers-lieu & coworking, FabLab<br>- Association<br>- Maison de quartier<br>- Point Information Médiation Multi Services (PIMMS)<br>- Maison de Service au Public (MSAP)<br>- Bibliothèque / Médiathèque<br>- Organisme de formations<br>- Pôle Emploi<br>- Commune (Ville, CCAS, Centre Culturel...)<br>- Intercommunalité (EPCI)<br>- Administration / Collectivité territoriale<br>- Département (UTPAS, MDS, MDSI, UTAS...)<br>- Préfecture, Sous-Préfecture<br>- Autre / Inconnu|
 
 ## adresse du lieu
 
@@ -127,7 +127,13 @@ Ce document n'est pas nécessairement à jour !
 
 ## tarifs
 
-### Option 1
+### Option retenue
+
+|Nom actuel du champ|Type de valeur|Exemples de valeur|Toutes les valeurs possibles actuellement|
+|-|-|-|-|
+|- `tarifs`|chaine de caractère, multi-valeur, avec mapping|- ``|**PLUSIEURS valeurs possibles**<br>- Gratuit<br>- Adhérent<br>- Payant<br>- (autres ? 📝 à compléter)|
+
+### Autre option (non retenue)
 
 > Si le lieu n'est pas 100% gratuit, l'indiquer dans le csv dans une colonne spécifique, avec les détails (texte libre).
 
@@ -136,17 +142,15 @@ Ce document n'est pas nécessairement à jour !
 |`gratuit`|vrai ou faux|généré automatiquement<br>Option 1 : <br>- `vrai` si la colonne n'existe pas, est vide ou est égale à 'Gratuit'<br>- `faux` si la colonne n'est pas vide<br>Option 2 : <br>- `vrai si la colonne est égale à Gratuit`<br>- `faux` sinon|
 |`tarifs_details` (si `gratuit` est faux)|chaine de caractère libre|- `Gratuit pour les adhérents`|
 
-### Option 2
 
-|Nom actuel du champ|Type de valeur|Exemples de valeur|Toutes les valeurs possibles actuellement|
-|-|-|-|-|
-|- `tarifs`|chaine de caractère, multi-valeur, avec mapping|- ``|**PLUSIEURS valeurs possibles**<br>- Gratuit<br>- Adhérent<br>- Payant<br>- (autres ? 📝 à définir)|
 
 > exemple ? voir Hinaura
 
 ## services proposés
 
-📝 à définir
+|Nom actuel du champ|Type de valeur|Exemples de valeur|Toutes les valeurs possibles actuellement|
+|-|-|-|-|
+|- `services`|chaine de caractère, multi-valeur, avec mapping|- `Accompagnement aux démarches administratives en ligne,Acquisition de compétences numériques`|**PLUSIEURS valeurs possibles**<br>- Accès à un équipement informatique<br>- Accompagnement aux démarches administratives en ligne<br>- Acquisition de compétences numériques<br>- Évaluation de compétences numériques<br>- Pratiquer des activités récréatives numériques<br>- Vente de matériel informatique<br>- Stockage numérique sécurisé<br>- (autres ? 📝 à compléter)|
 
 Exemple de services : 
 ```
@@ -172,11 +176,9 @@ Tablette
 
 ## labels
 
-📝 à définir
-
 |Nom actuel du champ|Type de valeur|Exemples de valeur|Toutes les valeurs possibles actuellement|
 |-|-|-|-|
-|- `labels`|chaine de caractère, multi-valeur, avec mapping|- `APTIC, Aidants Connect, Label départemental`|**PLUSIEURS valeurs possibles**<br>- France Services<br>- Aidants Connect<br>- APTIC<br>- Fabriques de Territoire<br>- (autres ? 📝 à définir)|
+|- `labels`|chaine de caractère, multi-valeur, avec mapping|- `APTIC, Aidants Connect, Label départemental`|**PLUSIEURS valeurs possibles**<br>- France Services<br>- Aidants Connect<br>- APTIC<br>- Fabriques de Territoire<br>- Grande École du Numérique<br>- (autres ? 📝 à compléter)|
 
 ℹ️ Certaines valeurs, comme `Tiers-lieux` ou `EPN`, sont à mettre dans la colonne `type` 
 
@@ -216,7 +218,7 @@ Tablette
 
 |Nom actuel du champ|Type de valeur|Exemples de valeur|Toutes les valeurs possibles actuellement|
 |-|-|-|-|
-|- `accessibilite`|chaine de caractère, multi-valeur, avec mapping|- ``|**PLUSIEURS valeurs possibles**<br>- (📝 à définir)|
+|- `accessibilite`|chaine de caractère, multi-valeur, avec mapping|- `Handicap visuel,Handicap auditif`|**PLUSIEURS valeurs possibles**<br>- `Handicap moteur`<br>- `Handicap visuel`<br>- `Handicap auditif`<br>- `Handicap intellectuel ou psychique`<br>- (autres ? 📝 à compléter)|
 
 ## siret
 
@@ -267,7 +269,7 @@ Tablette
 
 |Nom actuel du champ|Type de valeur|Exemples de valeur|
 |-|-|-|
-|`structure_porteuse`|chaine de caractère|- ``|
+|`structure_porteuse`|chaine de caractère|- `Mairie de Bron`|
 
 ## date de dernière mise à jour du lieu
 
